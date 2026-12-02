@@ -32,7 +32,7 @@ export class AtticScene extends RoomScene {
           [
             {
               speaker: "Sofá",
-              text: "Aqui é o sótão, você não está mais desesperado. Neste lugar o ser se relaciona consigo mesmo e quer ser si mesmo, o que para Kierkegaard é a fórmula para a fé.",
+              text: "Aqui é o sótão, você não está mais desesperado. Quem decide ficar nesse lugar consegue relacionar consigo mesmo e quer ser si mesmo, o que para Kierkegaard é a fórmula para a fé.",
             },
             {
               speaker: "Casa",
