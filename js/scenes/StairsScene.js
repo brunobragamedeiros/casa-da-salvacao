@@ -104,14 +104,14 @@ export class StairsScene extends RoomScene {
   askRiddle() {
     this.dialogue.say([
       {
-        speaker: "Enigma da escada",
+        speaker: "Decisão da escada",
         text: "Segundo Kierkegaard, quem está mais desesperado?",
         choices: [
           {
             label: "Aquele que tem consciência do desespero sofre mais intensamente.",
             onChoose: () =>
               this.dialogue.say(
-                [{ speaker: "Enigma da escada", text: "Resposta correta." }],
+                [{ speaker: "Decisão da escada", text: "Resposta correta." }],
                 () => this.openGate(true),
               ),
           },
@@ -120,7 +120,7 @@ export class StairsScene extends RoomScene {
             onChoose: () => {
               this.dialogue.say([
                 {
-                  speaker: "Enigma da escada",
+                  speaker: "Decisão da escada",
                   text: "Resposta incorreta.",
                 },
               ]);

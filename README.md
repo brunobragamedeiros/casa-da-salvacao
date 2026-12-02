@@ -30,7 +30,7 @@ Para parar o servidor: `Ctrl+C` no Terminal.
 | A / D (ou setas) | Andar |
 | Espaço | Pular |
 | E / Enter | Interagir / avançar diálogo |
-| 1 / 2 | Escolher opção nos enigmas |
+| 1 / 2 | Escolher opção nas decisões |
 
 ## Estrutura
 
