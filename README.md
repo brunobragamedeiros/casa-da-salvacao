@@ -1,4 +1,4 @@
-# A Casa do Desespero
+# A Casa da Salvação
 
 Protótipo educacional 2D em navegador, com HTML, CSS, JavaScript e Phaser 3.
 Inspirado em *A Doença para a Morte*, de Søren Kierkegaard.

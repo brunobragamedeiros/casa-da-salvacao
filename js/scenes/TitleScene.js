@@ -31,7 +31,7 @@ export class TitleScene extends Phaser.Scene {
       .play("hero-idle");
 
     this.add
-      .text(480, 72, "A CASA DO DESESPERO", {
+      .text(480, 72, "A CASA DA SALVAÇÃO", {
         fontFamily: FONT.ui,
         fontSize: "46px",
         color: INK.text,
